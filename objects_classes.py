@@ -1,18 +1,18 @@
 # define a class
-# class Bike:
-#     name = ""
-#     gear = 0
-#
-#
-# # create object of class
-# bike1 = Bike()
-#
-# # access attributes and assign new values
-# bike1.gear = 11
-# bike1.name = "Mountain bike"
-#
-# print(f"Name:{bike1.name}, Gears:{bike1.gear} ")
-#
+class Bike:
+    name = ""
+    gear = 0
+
+
+# create object of class
+bike1 = Bike()
+
+# access attributes and assign new values
+bike1.gear = 11
+bike1.name = "Mountain bike"
+
+print(f"Name:{bike1.name}, Gears:{bike1.gear} ")
+
 
 # define a class
 class Employee:
@@ -62,4 +62,5 @@ class Student:
 s = Student("Joel", 100)
 s.viewStudent()
 #print(s.__name)
+
 
